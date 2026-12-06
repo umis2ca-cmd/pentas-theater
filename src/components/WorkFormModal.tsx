@@ -337,6 +337,7 @@ export function WorkFormModal({
                         <img
                           src={cand.posterUrl}
                           alt={cand.title}
+                          referrerPolicy="no-referrer"
                           className="w-full h-full object-cover"
                         />
                       ) : (
@@ -496,6 +497,7 @@ export function WorkFormModal({
                     <img
                       src={posterUrl}
                       alt="Poster preview"
+                      referrerPolicy="no-referrer"
                       className="h-24 w-16 object-cover rounded-lg border border-white/40"
                     />
                   )}
@@ -527,6 +529,7 @@ export function WorkFormModal({
                     <img
                       src={backdropUrl}
                       alt="Backdrop preview"
+                      referrerPolicy="no-referrer"
                       className="h-24 w-42 object-cover rounded-lg border border-white/40"
                     />
                   )}

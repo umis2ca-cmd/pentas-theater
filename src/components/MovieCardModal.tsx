@@ -249,7 +249,7 @@ export function MovieCardModal({ work, onClose }: MovieCardModalProps) {
                                   <img
                                     src={activeImageUrl}
                                     alt={work.title}
-                                    crossOrigin="anonymous"
+                                    referrerPolicy="no-referrer"
                                     className="w-full h-full"
                                     style={imageStyle}
                                   />
@@ -323,7 +323,7 @@ export function MovieCardModal({ work, onClose }: MovieCardModalProps) {
                                 <img
                                   src={activeImageUrl}
                                   alt={work.title}
-                                  crossOrigin="anonymous"
+                                  referrerPolicy="no-referrer"
                                   className="w-full h-full"
                                   style={imageStyle}
                                 />
@@ -393,7 +393,7 @@ export function MovieCardModal({ work, onClose }: MovieCardModalProps) {
                                 <img
                                   src={activeImageUrl}
                                   alt={work.title}
-                                  crossOrigin="anonymous"
+                                  referrerPolicy="no-referrer"
                                   className="w-full h-full"
                                   style={imageStyle}
                                 />
@@ -545,7 +545,7 @@ export function MovieCardModal({ work, onClose }: MovieCardModalProps) {
                         <img
                           src={activeImageUrl}
                           alt=""
-                          crossOrigin="anonymous"
+                          referrerPolicy="no-referrer"
                           className="absolute inset-0 w-full h-full object-cover opacity-25 blur-2xl scale-110"
                         />
                       )}
@@ -564,7 +564,7 @@ export function MovieCardModal({ work, onClose }: MovieCardModalProps) {
                             <img
                               src={activeImageUrl}
                               alt={work.title}
-                              crossOrigin="anonymous"
+                              referrerPolicy="no-referrer"
                               className="w-full h-full"
                               style={imageStyle}
                             />
@@ -608,7 +608,7 @@ export function MovieCardModal({ work, onClose }: MovieCardModalProps) {
                         <img
                           src={work.backdropUrl || activeImageUrl}
                           alt=""
-                          crossOrigin="anonymous"
+                          referrerPolicy="no-referrer"
                           className="absolute inset-0 w-full h-full object-cover scale-110 blur-xl opacity-75"
                         />
                       )}
@@ -638,7 +638,7 @@ export function MovieCardModal({ work, onClose }: MovieCardModalProps) {
                             <img
                               src={activeImageUrl}
                               alt={work.title}
-                              crossOrigin="anonymous"
+                              referrerPolicy="no-referrer"
                               className="w-full h-full"
                               style={imageStyle}
                             />

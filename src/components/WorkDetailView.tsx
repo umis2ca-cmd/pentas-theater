@@ -299,7 +299,7 @@ export function WorkDetailView({
           <img
             src={work.backdropUrl || work.posterUrl}
             alt={work.title}
-            crossOrigin="anonymous"
+            referrerPolicy="no-referrer"
             className="absolute inset-0 w-full h-full object-cover object-center"
           />
         ) : (
@@ -353,7 +353,7 @@ export function WorkDetailView({
                   <img
                     src={work.posterUrl}
                     alt={work.title}
-                    crossOrigin="anonymous"
+                    referrerPolicy="no-referrer"
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -654,7 +654,7 @@ export function WorkDetailView({
                             <img
                               src={scene.imageUrl}
                               alt={scene.quote || 'Favorite scene'}
-                              crossOrigin="anonymous"
+                              referrerPolicy="no-referrer"
                               className="w-full h-full object-cover"
                             />
                           ) : (
@@ -910,6 +910,7 @@ export function WorkDetailView({
                     <img
                       src={`https://img.youtube.com/vi/${work.youtubeTrailerKey}/hqdefault.jpg`}
                       alt="予告編サムネイル"
+                      referrerPolicy="no-referrer"
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition flex items-center justify-center">

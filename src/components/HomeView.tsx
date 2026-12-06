@@ -437,7 +437,7 @@ export function HomeView({ works, services, onSelectWork, onOpenAddWork }: HomeV
                   <img
                     src={work.posterUrl}
                     alt={work.title}
-                    crossOrigin="anonymous"
+                    referrerPolicy="no-referrer"
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 ) : (
@@ -530,7 +530,7 @@ export function HomeView({ works, services, onSelectWork, onOpenAddWork }: HomeV
                   <img
                     src={work.backdropUrl || work.posterUrl}
                     alt={work.title}
-                    crossOrigin="anonymous"
+                    referrerPolicy="no-referrer"
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 ) : (
