@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640">
+  <defs>
+    <linearGradient id="dusk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#351b45" />
+      <stop offset="48%" stop-color="#c45f7b" />
+      <stop offset="85%" stop-color="#f7b089" />
+      <stop offset="100%" stop-color="#fde5cc" />
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="72%" cy="32%" r="28%">
+      <stop offset="0%" stop-color="#fff7d6" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#f5a87a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="960" height="640" fill="url(#dusk)" />
+  <rect width="960" height="640" fill="url(#lampGlow)" />
+  <!-- Warm cafe window frame -->
+  <rect x="70" y="60" width="820" height="520" rx="14" fill="none" stroke="#2d1734" stroke-width="18" />
+  <line x1="480" y1="60" x2="480" y2="580" stroke="#2d1734" stroke-width="10" />
+  <!-- Outside sea & sunset -->
+  <circle cx="310" cy="370" r="54" fill="#fff3d6" fill-opacity="0.88" />
+  <rect x="79" y="400" width="802" height="171" fill="#4f294a" fill-opacity="0.58" />
+  <!-- Two coffee cups on counter -->
+  <rect x="79" y="485" width="802" height="86" fill="#2b1629" />
+  <rect x="260" y="445" width="46" height="40" rx="6" fill="#fff7ef" />
+  <path d="M306 454 Q322 454 322 465 Q322 476 306 476" fill="none" stroke="#fff7ef" stroke-width="5" />
+  <rect x="615" y="445" width="46" height="40" rx="6" fill="#ffe6ec" />
+  <path d="M661 454 Q677 454 677 465 Q677 476 661 476" fill="none" stroke="#ffe6ec" stroke-width="5" />
+  <!-- Steam wisps -->
+  <path d="M276 432 Q270 412 282 396" fill="none" stroke="#ffffff" stroke-width="3" stroke-opacity="0.55" stroke-linecap="round" />
+  <path d="M635 432 Q642 410 630 392" fill="none" stroke="#ffffff" stroke-width="3" stroke-opacity="0.55" stroke-linecap="round" />
+  <!-- Hanging warm pendant lamp -->
+  <line x1="690" y1="60" x2="690" y2="175" stroke="#231026" stroke-width="4" />
+  <path d="M655 205 Q690 160 725 205 Z" fill="#2d1734" />
+  <circle cx="690" cy="208" r="14" fill="#fff8d6" />
+</svg>

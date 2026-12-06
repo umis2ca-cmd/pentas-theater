@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bgSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1330" />
+      <stop offset="32%" stop-color="#5d2c56" />
+      <stop offset="62%" stop-color="#d4687d" />
+      <stop offset="85%" stop-color="#f7b18a" />
+      <stop offset="100%" stop-color="#fde4c8" />
+    </linearGradient>
+    <radialGradient id="glow" cx="64%" cy="54%" r="42%">
+      <stop offset="0%" stop-color="#fff8e8" stop-opacity="0.95" />
+      <stop offset="40%" stop-color="#ffcca6" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#e37c94" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="water" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c4161" stop-opacity="0.86" />
+      <stop offset="100%" stop-color="#1a1026" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bgSky)" />
+  <rect width="1280" height="720" fill="url(#glow)" />
+  <!-- Soft clouds -->
+  <ellipse cx="260" cy="180" rx="280" ry="34" fill="#ffd8c4" fill-opacity="0.2" />
+  <ellipse cx="940" cy="210" rx="310" ry="38" fill="#ffbfa6" fill-opacity="0.25" />
+  <ellipse cx="640" cy="340" rx="420" ry="26" fill="#ffe7cf" fill-opacity="0.28" />
+  <!-- Sunset sun -->
+  <circle cx="820" cy="395" r="78" fill="#fff7e2" fill-opacity="0.9" />
+  <!-- Coastal mountains -->
+  <path d="M0 475 Q220 390 460 445 T980 435 T1280 415 L1280 720 L0 720 Z" fill="#351d3d" fill-opacity="0.72" />
+  <!-- Sea -->
+  <rect y="475" width="1280" height="245" fill="url(#water)" />
+  <ellipse cx="820" cy="505" rx="140" ry="14" fill="#ffe9cc" fill-opacity="0.6" />
+  <ellipse cx="820" cy="540" rx="95" ry="9" fill="#ffd1ad" fill-opacity="0.45" />
+  <ellipse cx="820" cy="575" rx="58" ry="6" fill="#ffba99" fill-opacity="0.32" />
+  <!-- Seaside train station canopy & bench -->
+  <path d="M0 570 L1280 570 L1280 720 L0 720 Z" fill="#170c21" fill-opacity="0.92" />
+  <line x1="0" y1="548" x2="1280" y2="548" stroke="#2d173b" stroke-width="5" />
+  <line x1="0" y1="560" x2="1280" y2="560" stroke="#2d173b" stroke-width="3" />
+  <!-- Overhead power lines -->
+  <path d="M0 110 Q640 185 1280 95" fill="none" stroke="#23122d" stroke-width="2" stroke-opacity="0.45" />
+  <path d="M0 140 Q640 220 1280 125" fill="none" stroke="#23122d" stroke-width="1.5" stroke-opacity="0.35" />
+  <!-- Two silhouettes on the right -->
+  <g fill="#190d24">
+    <circle cx="765" cy="492" r="14" />
+    <path d="M748 572 L754 510 Q765 503 776 510 L782 572 Z" />
+    <circle cx="816" cy="500" r="13" />
+    <path d="M800 572 L805 516 Q816 509 827 516 L836 572 Z" />
+  </g>
+  <!-- Sakura petals drifting -->
+  <g fill="#ffd8e9" fill-opacity="0.82">
+    <ellipse cx="190" cy="240" rx="10" ry="4.5" transform="rotate(-22 190 240)" />
+    <ellipse cx="420" cy="175" rx="8" ry="3.5" transform="rotate(28 420 175)" />
+    <ellipse cx="640" cy="260" rx="9" ry="4" transform="rotate(-15 640 260)" />
+    <ellipse cx="1050" cy="295" rx="11" ry="4.5" transform="rotate(20 1050 295)" />
+    <ellipse cx="1140" cy="445" rx="8" ry="3.5" transform="rotate(-32 1140 445)" />
+    <ellipse cx="330" cy="410" rx="7" ry="3" transform="rotate(16 330 410)" />
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "name": "Pentas Theater（ペンタス・シアター）",
+  "short_name": "Pentas Theater",
+  "description": "映画・アニメ・ドラマ・舞台の鑑賞記録＆ムービーカード生成パーソナルシアター",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff5f7",
+  "theme_color": "#f472b6",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

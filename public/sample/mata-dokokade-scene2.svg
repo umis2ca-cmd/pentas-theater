@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640">
+  <defs>
+    <linearGradient id="nightSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="45%" stop-color="#2e1d4a" />
+      <stop offset="85%" stop-color="#7c3a67" />
+      <stop offset="100%" stop-color="#d4728c" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" fill="url(#nightSky)" />
+  <!-- Stars -->
+  <g fill="#fff8eb">
+    <circle cx="140" cy="110" r="2.5" opacity="0.9" />
+    <circle cx="290" cy="85" r="2" opacity="0.7" />
+    <circle cx="480" cy="130" r="3" opacity="0.85" />
+    <circle cx="680" cy="95" r="2" opacity="0.8" />
+    <circle cx="810" cy="150" r="2.5" opacity="0.9" />
+    <circle cx="380" cy="200" r="1.8" opacity="0.6" />
+    <circle cx="600" cy="210" r="2" opacity="0.7" />
+  </g>
+  <!-- Crescent moon -->
+  <circle cx="740" cy="180" r="38" fill="#fff5d6" />
+  <circle cx="756" cy="170" r="34" fill="#26193f" />
+  <!-- Train passing along coastal bridge -->
+  <rect y="455" width="960" height="185" fill="#140c22" />
+  <rect x="130" y="390" width="700" height="62" rx="10" fill="#251838" />
+  <!-- Glowing train windows -->
+  <g fill="#ffe6b8" fill-opacity="0.92">
+    <rect x="165" y="406" width="64" height="28" rx="4" />
+    <rect x="248" y="406" width="64" height="28" rx="4" />
+    <rect x="331" y="406" width="64" height="28" rx="4" />
+    <rect x="414" y="406" width="64" height="28" rx="4" />
+    <rect x="497" y="406" width="64" height="28" rx="4" />
+    <rect x="580" y="406" width="64" height="28" rx="4" />
+    <rect x="663" y="406" width="64" height="28" rx="4" />
+    <rect x="746" y="406" width="54" height="28" rx="4" />
+  </g>
+  <!-- Reflected window lights on water -->
+  <g fill="#ffcf9e" fill-opacity="0.25">
+    <rect x="175" y="495" width="52" height="8" rx="4" />
+    <rect x="260" y="510" width="58" height="8" rx="4" />
+    <rect x="350" y="498" width="50" height="7" rx="4" />
+    <rect x="430" y="520" width="62" height="8" rx="4" />
+    <rect x="520" y="502" width="54" height="7" rx="4" />
+    <rect x="610" y="514" width="56" height="8" rx="4" />
+    <rect x="700" y="500" width="48" height="7" rx="4" />
+  </g>
+</svg>
